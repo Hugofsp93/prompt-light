@@ -6,20 +6,13 @@
 
 **Your prompts, lit up in the transcript.**
 
-<img src="assets/preview.gif" alt="prompt-light in Claude Code: each prompt sits on a band in the theme's accent color" width="760">
+Each prompt sits on a band in your theme's accent color, with the time you sent it.
+
+<img src="assets/preview.gif" alt="prompt-light in Claude Code: each prompt sits on a band in the theme's accent color" width="800">
 
 </div>
 
 ---
-
-## What it does
-
-Claude Code draws your prompts in almost the same color as the rest of the conversation. **prompt-light** puts each one on a band in your theme's accent color, with a line of space above and below, so you spot your own messages at a glance while you scroll.
-
-- **Follows your theme.** The band uses your Claude Code theme's `claude` color and the text uses `inverseText`. Change the theme and the band changes with it.
-- **Shows the time.** Each prompt carries the time you sent it on the band's right edge, kept with the conversation so it is still there when you reopen it.
-- **Only your prompts.** Notifications, plugin messages and subagent prompts keep the normal look.
-- **Tiny.** One file, no dependencies.
 
 ## Install
 
@@ -32,16 +25,16 @@ Inside Claude Code:
 
 Then start a new session.
 
-## Make it yours
-
-Hide or show the time:
+## Timestamps
 
 ```
 /prompt-light timestamps off
 /prompt-light timestamps on
 ```
 
-The choice is kept across sessions.
+On by default. The choice is kept across sessions.
+
+## Colors
 
 The colors are at the top of [`hooks/index.tsx`](hooks/index.tsx):
 
@@ -52,8 +45,17 @@ const FOREGROUND = 'inverseText'
 
 For a quieter band, try `'suggestion'` with `'text'`.
 
+## Good to know
+
+- The band follows your Claude Code theme. Change the theme and the band changes with it.
+- Only your own prompts get the band. Notifications and plugin messages keep the normal look.
+
 ## Uninstall
 
 ```
 /plugin uninstall prompt-light@prompt-light
 ```
+
+## More mods
+
+Part of [sorcerer-mods](https://github.com/Hugofsp93/sorcerer-mods): small mods that make Claude Code cooler to work in.
