@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="96">
+
 # prompt-light
 
 **Your prompts, lit up in the transcript.**
@@ -61,9 +63,3 @@ For a quieter band, try `'suggestion'` with `'text'`.
 ## Pairs well with
 
 [fold-answers](https://github.com/Hugofsp93/fold-answers): fold long answers away and keep only your prompts.
-
-<div align="center">
-
-<sub>Made on Arrakis. The spice must flow.</sub>
-
-</div>
