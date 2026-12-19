@@ -1,0 +1,9 @@
+{
+  "name": "prompt-light",
+  "version": "0.1.0",
+  "description": "Lights up your own prompts in the transcript, in your theme's colors, so you find them while scrolling",
+  "author": { "name": "Hugofsp93", "url": "https://github.com/Hugofsp93" },
+  "homepage": "https://github.com/Hugofsp93/prompt-light",
+  "repository": "https://github.com/Hugofsp93/prompt-light",
+  "keywords": ["prompt", "highlight", "theme", "terminal", "mod"]
+}

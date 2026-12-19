@@ -1,0 +1,15 @@
+{
+  "name": "prompt-light",
+  "owner": { "name": "Hugofsp93", "url": "https://github.com/Hugofsp93" },
+  "plugins": [
+    {
+      "name": "prompt-light",
+      "source": "./",
+      "description": "Lights up your own prompts in the transcript, in your theme's colors, so you find them while scrolling",
+      "version": "0.1.0",
+      "author": { "name": "Hugofsp93", "url": "https://github.com/Hugofsp93" },
+      "homepage": "https://github.com/Hugofsp93/prompt-light",
+      "repository": "https://github.com/Hugofsp93/prompt-light"
+    }
+  ]
+}
