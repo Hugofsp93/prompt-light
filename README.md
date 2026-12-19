@@ -1,12 +1,10 @@
-<div align="center">
-
-<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="96">
+<img src="https://sorcerers.app/icon.png" alt="Sorcerer logo" width="36" align="right">
 
 # prompt-light
 
-**Your prompts, lit up in the transcript.**
+<div align="left">
 
-*"Fear is the mind-killer."* So is scrolling through a long session looking for the thing you asked.
+**Your prompts, lit up in the transcript.**
 
 <img src="assets/preview.gif" alt="prompt-light in Claude Code: each prompt sits on a band in the theme's accent color" width="760">
 
@@ -59,7 +57,3 @@ For a quieter band, try `'suggestion'` with `'text'`.
 ```
 /plugin uninstall prompt-light@prompt-light
 ```
-
-## Pairs well with
-
-[fold-answers](https://github.com/Hugofsp93/fold-answers): fold long answers away and keep only your prompts.
