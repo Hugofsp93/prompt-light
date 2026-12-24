@@ -14,6 +14,14 @@ declare module 'claude-code' {
 // prompt uuid -> "HH:MM", kept with the conversation so a reopened session still shows it.
 const times = atom({ plugin: 'prompt-light', key: 'times' } as const, {})
 
+// After a phone message with 2+ images, Remote Control draws some rows with the id's last group
+// zeroed (…-8c60-000000000000 for …-8c60-592095479db6): match those by the first 24 characters.
+const ZEROED = /-0{12}$/
+const sameRow = (stored: string | undefined, drawn: string) =>
+  stored === drawn || (stored !== undefined && ZEROED.test(drawn) && stored.startsWith(drawn.slice(0, 24)))
+const find = <T,>(map: Record<string, T>, drawn: string): T | undefined =>
+  map[drawn] ?? Object.entries(map).find(([k]) => k !== drawn && sameRow(k, drawn))?.[1]
+
 const showTimes = async ($: EngineInterface) => (await $.store.get('timestamps')) !== 'off'
 
 export const register: Register = on => {
@@ -51,7 +59,7 @@ export const register: Register = on => {
 
   on('ui.render', { component: 'UserMessage', props: { origin: { kind: 'composer' } } }, async ($, e) => {
     const { Box, Text } = $.ui.resolve(e)
-    const time = (await showTimes($)) ? (await read($, times))[e.requestId] : undefined
+    const time = (await showTimes($)) ? find(await read($, times), e.requestId) : undefined
 
     return (
       <Box backgroundColor={BACKGROUND} paddingX={2} paddingY={1} marginY={1} width="100%" justifyContent="space-between">
